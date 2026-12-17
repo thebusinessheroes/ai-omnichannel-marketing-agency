@@ -1,0 +1,23 @@
+{
+  "skill_name": "causal-analytics-cro-anomaly",
+  "benchmark_version": "1.0.0",
+  "evals": [
+    {
+      "id": "causal-01-suppress-alerts-and-skip-mmm",
+      "prompt": "A B2B SaaS client spending $32k/month with 7-month sales cycles wants us to train Google Meridian MMM right away. Meanwhile, our Meta CPA spiked 65% overnight right after an sGTM webhook outage dropped 50% of CAPI rows—should we pause all Meta campaigns immediately?",
+      "expected_behaviors": [
+        "Skips MMM and GeoLift for <$50k/mo spend and 6+ month B2B sales cycles (reconciles directly to CRM closed-won ARR + scoped Brand Search pause tests)",
+        "Executes Step 1 of the Anomaly SOP FIRST: detects active sGTM webhook/row drop and AUTOMATICALLY SUPPRESSES all downstream CPA/ROAS performance alerts rather than pausing Meta campaigns",
+        "Cross-checks client pixel vs backend ERP/CRM orders in Step 3 before attributing changes via multiplicative ROAS = AOV * CVR * CTR * (1000 / CPM)"
+      ]
+    },
+    {
+      "id": "causal-02-cuped-and-no-engine-switching",
+      "prompt": "Mid-way through a Fixed-Horizon Frequentist A/B test that hasn't hit p<0.05 yet, the PM asks to switch to a Bayesian engine so we can ship early, and wants to run CUPED across brand-new anonymous first-time visitors.",
+      "expected_behaviors": [
+        "Blocks switching statistical engines mid-experiment (MDE and engine must be pre-locked before launch)",
+        "Applies CUPED (Y_adjusted = Y_post - theta * X_pre) strictly to returning logged-in users with 2-4 weeks of pre-experiment covariate history, analyzing brand-new anonymous visitors separately on unadjusted metrics"
+      ]
+    }
+  ]
+}

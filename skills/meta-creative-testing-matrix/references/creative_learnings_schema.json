@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MetaCreativeLearningVerdict",
+  "description": "Structured Episodic Memory record for Meta Two-Campaign creative testing sprints.",
+  "type": "object",
+  "required": [
+    "verdict_id",
+    "evaluated_at_iso",
+    "client_code",
+    "campaign_tier",
+    "ad_id",
+    "post_id",
+    "hypothesis_layer",
+    "concept_angle",
+    "format",
+    "hook_type",
+    "target_cpa_usd",
+    "spend_usd",
+    "days_live",
+    "impressions",
+    "conversions",
+    "frequency",
+    "peak_ctr_pct",
+    "current_ctr_pct",
+    "hook_rate_3s_pct",
+    "gate_triggered",
+    "action",
+    "next_iteration_brief"
+  ],
+  "properties": {
+    "verdict_id": { "type": "string" },
+    "evaluated_at_iso": { "type": "string", "format": "date-time" },
+    "client_code": { "type": "string" },
+    "campaign_tier": { "type": "string", "enum": ["ABO_TESTING", "CBO_ADVANTAGE_SCALING"] },
+    "ad_id": { "type": "string" },
+    "post_id": { "type": "string", "description": "Preserved on Graduation to retain social proof." },
+    "hypothesis_layer": {
+      "type": "string",
+      "enum": ["concept_angle", "format", "3s_hook", "copy_angle"]
+    },
+    "concept_angle": { "type": "string" },
+    "format": { "type": "string", "enum": ["9_16_reels_video", "4_5_feed_video", "static", "carousel", "partnership_ugc"] },
+    "hook_type": { "type": "string", "enum": ["pattern_interrupt", "contrarian", "outcome_anchored", "other"] },
+    "target_cpa_usd": { "type": "number", "exclusiveMinimum": 0 },
+    "spend_usd": { "type": "number", "minimum": 0 },
+    "days_live": { "type": "number", "minimum": 0 },
+    "impressions": { "type": "integer", "minimum": 0 },
+    "conversions": { "type": "integer", "minimum": 0 },
+    "frequency": { "type": "number", "minimum": 0 },
+    "peak_ctr_pct": { "type": "number", "minimum": 0 },
+    "current_ctr_pct": { "type": "number", "minimum": 0 },
+    "hook_rate_3s_pct": { "type": "number", "minimum": 0 },
+    "gate_triggered": {
+      "type": "string",
+      "enum": ["KILL_GATE_1", "KILL_GATE_2", "FATIGUE_GATE", "GRADUATION_GATE", "HOLD_LEARNING"]
+    },
+    "action": {
+      "type": "string",
+      "enum": ["PAUSE_IMMEDIATELY", "RETIRE_AND_REHOOK", "GRADUATE_PRESERVE_POST_ID", "CONTINUE_TEST"]
+    },
+    "next_iteration_brief": { "type": "string" }
+  }
+}

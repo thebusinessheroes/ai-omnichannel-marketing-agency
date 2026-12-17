@@ -1,0 +1,18 @@
+# macOS metadata & AppleDouble sidecars
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local env / secrets / temp outputs
+.env
+.env.*
+*.log
+.tmp/

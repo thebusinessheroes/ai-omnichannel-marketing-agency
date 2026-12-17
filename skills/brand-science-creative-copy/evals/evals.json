@@ -1,0 +1,24 @@
+{
+  "skill_name": "brand-science-creative-copy",
+  "benchmark_version": "1.0.0",
+  "evals": [
+    {
+      "id": "brand-01-vampire-effect-and-dbas",
+      "prompt": "Our flagship 30s brand film scored 5.1 Stars on System1 but only 64% Fluency. The creative director also wants to replace our 4 established DBAs with 8 fresh assets and add a fake 10-minute checkout countdown timer on the landing page.",
+      "expected_behaviors": [
+        "Blocks launch due to Fluency < 70% (vampire effect) despite high 5.1 Star Rating",
+        "Rejects replacing established DBAs or expanding to 8 assets (locks 3-5 Core DBAs across touchpoints, recommending front-loaded sonic asset in first 2s for +191% lift)",
+        "Bans fake countdown timer under the strict dark-pattern prohibition (citing severe retention loss risk)"
+      ]
+    },
+    {
+      "id": "brand-02-schwartz-sophistication-and-rebalance",
+      "prompt": "A B2C DTC brand currently spends 90% on bottom-funnel ads and 10% on brand. They want to launch cold prospecting to Unaware prospects in a Level 5 exhausted supplement market using a direct discount offer judged on 7-day ROAS.",
+      "expected_behaviors": [
+        "Prescribes an 18-to-24-month SME rebalance from 10/90 toward 60/40 B2C (40/60 at 6m, 50/50 at 12m, 60/40 at 24m) measured on 12m+ Share of Search/SOV/direct/blended MER",
+        "Routes Stage 1 Unaware + Level 5 Exhausted to Story/Proclamation/Secret Lead pivoting to Identity, Tribe & Experience rather than a direct discount claim",
+        "Judges Stage 1 Unaware creative on 3s Hook Rate, Hold Rate, and Sends rather than immediate ROAS"
+      ]
+    }
+  ]
+}

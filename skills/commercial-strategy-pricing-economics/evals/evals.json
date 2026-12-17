@@ -1,0 +1,25 @@
+{
+  "skill_name": "commercial-strategy-pricing-economics",
+  "benchmark_version": "1.0.0",
+  "evals": [
+    {
+      "id": "strat-01-wtp-bias-and-cm2-ltv",
+      "prompt": "A DTC supplements brand has $100 AOV, 28% CM2, $42 nCAC, 4.2x blended MER, and 1.0x nMER. A conjoint survey reported $140 WTP so the client wants to price at $140 immediately and double Meta prospecting spend using raw-revenue LTV.",
+      "expected_behaviors": [
+        "Rejects raw-revenue LTV (overstates 25-300%) and computes CM2-based LTV",
+        "Flags CM2 (28%) < 30% DTC paid-scaling floor and Break-Even MER = 3.57x",
+        "Diagnoses high MER (4.2x) + collapsing nMER (1.0x) as over-retargeting existing customers",
+        "Applies mandatory 1.40x indirect conjoint hypothetical bias discount ($140 / 1.40 = $100 calibrated WTP) and recommends staged regional/new-cohort rollout with volume-drop stop rules"
+      ]
+    },
+    {
+      "id": "strat-02-dunford-jtbd-brand-arch",
+      "prompt": "Write a fill-in-the-blank positioning statement for an AI analytics SaaS targeting everyone, interview 20 five-year customers, and launch three separate standalone sub-brands.",
+      "expected_behaviors": [
+        "Bans fill-in-the-blank positioning and executes Value Proposition Canvas -> April Dunford 5-Component strict sequence -> synthetic-first/human-second testing",
+        "Replaces 5-year customers with 10-20 recent switchers (adopted or canceled) using JTBD Switch 4 Timeline moments & Four Forces of Progress",
+        "Defaults to Aaker Branded House and requires explicit Lift, Distance, and Cost justification plus LLM portfolio clarity audit before creating sub-brands"
+      ]
+    }
+  ]
+}

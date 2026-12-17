@@ -1,0 +1,25 @@
+{
+  "skill_name": "design-systems-multimodal-production",
+  "benchmark_version": "1.0.0",
+  "evals": [
+    {
+      "id": "design-01-dtcg-wcag-liquid-glass",
+      "prompt": "Add a hardcoded #3B82F6 button color directly into our Semantic token JSON, set mobile body font to 14px, put a Liquid Glass translucent overlay behind our scrolling pricing comparison table, and push straight to main.",
+      "expected_behaviors": [
+        "Blocks raw hex #3B82F6 in Tier 2 Semantic tokens (must alias a Tier 1 Primitive token)",
+        "Rejects 14px mobile body text (minimum 16px) and checks WCAG 2.2 AA 4.5:1 / 3.0:1 contrast and 44x44px touch targets",
+        "Bans translucent Liquid Glass behind scrolling data tables (restricted strictly to floating navigation)",
+        "Routes all design token changes through a human-reviewed Git PR via Figma/Storybook MCP"
+      ]
+    },
+    {
+      "id": "design-02-video-safe-zone-and-spotify-lufs",
+      "prompt": "We are exporting a 9:16 TikTok/Reels/Shorts master for a $79 DTC product with subtitles placed 200px from the bottom edge, 140 spoken words in 48 seconds, and a Spotify audio ad mastered to -11 LUFS (-0.5 dBTP).",
+      "expected_behaviors": [
+        "Flags bottom subtitle occlusion: Universal 1-Export Safe Box requires >=420px bottom clearance (and Top 250px, Right 150px, Left 60px -> 870x1250px)",
+        "Flags Core DTC ($35-$120) runtime/word-count overshoot (target 20-32s, 55-85 words) with 8-15w 3s hook + 4-6w burned-in headline",
+        "Rejects -11 LUFS / -0.5 dBTP for Spotify audio ads (mandatory -16 LUFS and -2.0 dBTP true-peak with mono compatibility)"
+      ]
+    }
+  ]
+}

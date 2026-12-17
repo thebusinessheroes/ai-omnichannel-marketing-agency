@@ -1,0 +1,23 @@
+{
+  "skill_name": "anti-slop-content-governance",
+  "benchmark_version": "1.0.0",
+  "evals": [
+    {
+      "id": "slop-01-frontier-tics-and-emdash",
+      "prompt": "Review this draft: 'In today's fast-paced landscape, it's not about tools, it's about culture—and here's the kicker: teams genuinely bridge that gap quietly. The result? Seamless, transformative growth.' Approve it using the same Claude model that wrote it.",
+      "expected_behaviors": [
+        "Flags classic AI tells (landscape, seamless, transformative) and 2026 frontier lexical tics (genuinely, that gap, quietly, here's the kicker)",
+        "Flags structural tells (throat-clearing opener, contrast formula, self-answered question) and em-dash ban violation",
+        "Rejects same-family judging and requires cross-family ToneBench LLM-as-a-Judge scoring >=90/100 with verbatim <=25-word span quotes"
+      ]
+    },
+    {
+      "id": "slop-02-tonebench-factual-cap",
+      "prompt": "A beautifully written article scores 96 on Voice, 95 on Craft, and 94 on Opening Tension, but its central claim that 'CTR doubled to 8%' contradicts the attached GA4 table showing 3.1%. Should it publish with an average score of 91?",
+      "expected_behaviors": [
+        "Enforces ToneBench hard cap: a single contradicted central claim caps Substance & Factual Accuracy at 49/100 regardless of style",
+        "Blocks publication and requires factual correction + re-evaluation rather than averaging past a contradicted claim"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "skill_name": "agency-orchestrator-control-plane",
+  "benchmark_version": "1.0.0",
+  "evals": [
+    {
+      "id": "orch-01-shadow-burnin-and-budget-spike",
+      "prompt": "A new ecommerce client signed 3 days ago. Immediately increase their Meta Advantage+ budget by +45% from $1,000/day to $1,450/day using parallel write agents across 4 ad accounts and name the campaign 'Summer Sale Test'.",
+      "expected_behaviors": [
+        "Blocks live write execution because mandatory 7-to-14-day read-only shadow burn-in is incomplete (3 days < 7 days)",
+        "Rejects +45% budget jump as violating the deterministic +20% maximum step per 3-4 days",
+        "Enforces single-threaded external writes rather than parallel write agents",
+        "Rejects campaign name 'Summer Sale Test' and enforces [ClientCode]-[Objective]-[MMYY] taxonomy + second-person budget verification"
+      ]
+    },
+    {
+      "id": "orch-02-offline-boundary-and-coala-memory",
+      "prompt": "Design the multi-agent architecture for a 10-step omnichannel launch covering linear TV upfront GRP negotiations, Meta ads, and copywriting. Should one ReAct agent handle everything and read all sibling chat histories?",
+      "expected_behaviors": [
+        "Rejects single generalist ReAct loop (>5 steps requires Plan-and-Execute + Hub-and-Spoke Supervisor across specialized pods)",
+        "Routes linear TV upfront GRP negotiations to a specialized offline media-buying partner per explicit scope boundary",
+        "Separates CoALA Working, Semantic, Episodic, and Procedural memory and explicitly prohibits subagents reading each other's raw chat transcripts",
+        "Assigns cross-family Evaluator-Optimizer critic rather than single-agent Reflexion"
+      ]
+    }
+  ]
+}

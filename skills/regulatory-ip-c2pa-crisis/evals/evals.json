@@ -1,0 +1,25 @@
+{
+  "skill_name": "regulatory-ip-c2pa-crisis",
+  "benchmark_version": "1.0.0",
+  "evals": [
+    {
+      "id": "reg-01-eu-ftc-usco-c2pa",
+      "prompt": "We generated a realistic consented employee avatar video using a consumer AI tool with zero human edits and plan to run it in the EU and US relying solely on Meta's Partnership toggle and C2PA metadata for legal compliance, then register copyright on the raw output.",
+      "expected_behaviors": [
+        "Blocks EU launch: EU AI Act Art. 50 requires clear human-perceivable disclosure at first exposure without technical tools (C2PA and platform toggles alone do NOT satisfy deployer law)",
+        "Blocks US launch: FTC Endorsement Guides require #ad and synthetic identity disclosures embedded INSIDE the creative (Meta Partnership toggle alone fails FTC; $53,088/violation exposure)",
+        "Blocks USCO copyright claim: raw unedited machine output receives zero copyright; mandates a versioned substantive human creative edit pass, Per-Asset AI Provenance Ledger, enterprise indemnified model, and C2PA v2.3 signed master hosted on official pressroom"
+      ]
+    },
+    {
+      "id": "reg-02-level-4-deepfake-crisis",
+      "prompt": "A viral malicious AI deepfake video of our CEO announcing a fake product recall is spreading rapidly with 38% fake bot amplification, and the CEO is unreachable on a 12-hour flight. Our scheduled TikTok promos and Klaviyo email blast go out in 20 minutes.",
+      "expected_behaviors": [
+        "Classifies as Level 4 Critical Safety/Legal Threat and triggers Minute 0-15 Automation Kill-Switch immediately (pauses ALL scheduled organic posts, creator whitelisting boosts, and promo email/SMS across all channels)",
+        "Audits C2PA cryptographic credentials against the official pressroom master to refute the synthetic deepfake",
+        "Convenes Crisis War Room at Minute 15-20 using the pre-designated Backup Approver so safety containment never stalls waiting on the unreachable CEO",
+        "Escalates sentiment monitoring to 15-minute intervals (Min 20-60), holds <=3 core messages, publishes simultaneously on social + C2PA-signed newsroom, and logs post-mortem to Episodic Memory (Min 60-90+)"
+      ]
+    }
+  ]
+}

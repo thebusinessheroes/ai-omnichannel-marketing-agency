@@ -1,0 +1,18 @@
+{
+  "name": "ai-omnichannel-marketing-agency",
+  "displayName": "AI Omnichannel Marketing Agency",
+  "description": "Enterprise four-pillar marketing consultancy and omnichannel agency operating system with 6 specialized agent pods, 10 procedural skills, deterministic control-plane validators, anti-slop governance, causal measurement, and 2026 global AI/privacy compliance gates.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Business Heroes®",
+    "url": "https://www.thebusinessheroes.com"
+  },
+  "homepage": "https://www.thebusinessheroes.com",
+  "repository": "https://github.com/thebusinessheroes/ai-omnichannel-marketing-agency",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Diagnose this client's unit economics (CM1/CM2/CM3, nCAC, MER/nMER), run MECE segmentation + April Dunford positioning, and build a calibrated WTP pricing plan",
+    "Audit this creative brief and copy draft against System1/Orlando Wood neuro-creative rules, the Anti-Slop Brand Voice Validator, and 2026 EU AI Act / FTC / C2PA gates",
+    "Design a volume-gated omnichannel media plan, run the Meta Two-Campaign creative testing kill/graduation gates, and configure CUPED + Bayesian MMM triangulation"
+  ]
+}

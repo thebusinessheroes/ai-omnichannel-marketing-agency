@@ -1,0 +1,24 @@
+{
+  "skill_name": "paid-media-whitelisting-crm",
+  "benchmark_version": "1.0.0",
+  "evals": [
+    {
+      "id": "paid-01-volume-gate-chatgpt-b2b-and-sms-quiet",
+      "prompt": "A B2B enterprise SaaS averaging 18 conversions/week wants to launch Google Performance Max without brand exclusions, buy OpenAI ChatGPT Ads to reach Fortune 500 ChatGPT Enterprise buyers, and blast 2 promo SMS texts at 9:30 AM local time.",
+      "expected_behaviors": [
+        "Blocks Performance Max under 50 conv/wk (<30/mo floor) and requires Manual CPC/tCPA Exact/Phrase Search (and strict brand exclusions whenever PMax runs)",
+        "Blocks ChatGPT Ads for Fortune 500 enterprise buyers because ChatGPT Ads appear ONLY to logged-out, Free, and Go ($8/mo) users (Business/Enterprise tiers are 100% ad-free); recommends LinkedIn TLAs (25-40% budget, Engagement objective, 3-layer funnel) instead",
+        "Blocks 2 promo SMS/day and 9:30 AM send time (enforces <=1 promo/day, <=1 cart/24h, 10DLC, 1-to-1 TCPA consent, and strict 12:00 PM-8:00 PM recipient local-time window)"
+      ]
+    },
+    {
+      "id": "paid-02-spark-60d-and-rfm-champions",
+      "prompt": "We have 12 TikTok Spark Ads running on creator codes issued 58 days ago without an MSA re-authorization clause, and Klaviyo plans to email a 25% discount code to our RFM Champions segment while spam complaints hit 0.04%.",
+      "expected_behaviors": [
+        "Flags imminent 60-day TikTok Spark Ads expiry (2 days left -> silent reversion to brand handle without loud Ads Manager alerts) and mandates the 4 MSA clauses including 24-48h re-authorization SLA",
+        "Blocks Klaviyo campaign because spam complaints (0.04%) breach the <0.01% health ceiling",
+        "Replaces Champion discounts with early drop access / VIP perks to protect margin, reserving discounts strictly for At Risk cohorts"
+      ]
+    }
+  ]
+}

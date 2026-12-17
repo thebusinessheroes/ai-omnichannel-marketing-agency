@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="AI Omnichannel Marketing Agency">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <!-- ~10% outer margin baked in (26px inset on 256x256 square) -->
+  <rect x="26" y="26" width="204" height="204" rx="44" fill="url(#bgGrad)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="3"/>
+  <!-- Outer omnichannel ring -->
+  <circle cx="128" cy="128" r="64" fill="none" stroke="url(#accentGrad)" stroke-width="5" stroke-dasharray="28 12" stroke-linecap="round"/>
+  <!-- 6 Pod spokes radiating from central orchestrator hub -->
+  <g stroke="#94A3B8" stroke-width="3" stroke-linecap="round">
+    <line x1="128" y1="128" x2="128" y2="64"/>
+    <line x1="128" y1="128" x2="183.4" y2="96"/>
+    <line x1="128" y1="128" x2="183.4" y2="160"/>
+    <line x1="128" y1="128" x2="128" y2="192"/>
+    <line x1="128" y1="128" x2="72.6" y2="160"/>
+    <line x1="128" y1="128" x2="72.6" y2="96"/>
+  </g>
+  <!-- 6 Pod nodes -->
+  <circle cx="128" cy="64" r="10" fill="#38BDF8" stroke="#0F172A" stroke-width="3"/>
+  <circle cx="183.4" cy="96" r="10" fill="#818CF8" stroke="#0F172A" stroke-width="3"/>
+  <circle cx="183.4" cy="160" r="10" fill="#F59E0B" stroke="#0F172A" stroke-width="3"/>
+  <circle cx="128" cy="192" r="10" fill="#34D399" stroke="#0F172A" stroke-width="3"/>
+  <circle cx="72.6" cy="160" r="10" fill="#FB7185" stroke="#0F172A" stroke-width="3"/>
+  <circle cx="72.6" cy="96" r="10" fill="#A78BFA" stroke="#0F172A" stroke-width="3"/>
+  <!-- Central Orchestrator Hub -->
+  <circle cx="128" cy="128" r="24" fill="#F8FAFC" stroke="url(#accentGrad)" stroke-width="5"/>
+  <path d="M117 134 L125 119 L131 128 L139 116" fill="none" stroke="#0F172A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="139" cy="116" r="3" fill="#F59E0B"/>
+</svg>

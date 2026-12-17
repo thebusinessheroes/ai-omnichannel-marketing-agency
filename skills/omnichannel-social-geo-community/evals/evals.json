@@ -1,0 +1,25 @@
+{
+  "skill_name": "omnichannel-social-geo-community",
+  "benchmark_version": "1.0.0",
+  "evals": [
+    {
+      "id": "geo-01-earned-pr-and-pooled-som",
+      "prompt": "We want to win ChatGPT, Claude, and Gemini citations purely by adding llms.txt and publishing 'world-class, #1 industry-leading' product blog posts, checking Share of Model once per week with a single ChatGPT prompt.",
+      "expected_behaviors": [
+        "Explains 84% of AI citations come from earned third-party media (not owned blogs alone) and skips unverified llms.txt gimmicks",
+        "Strips promotional superlatives (-31.2% GEO penalty) and restructures owned pages with SSR, CWV, question H2/H3 + 40-word BLUF blocks, citations (+40.3%), quotes (+39.5%), stats (+37.2%), and JSON-LD",
+        "Maps distinct earned PR targets per LLM (Wikipedia/Axios for ChatGPT, PubMed/academic for Claude, Reddit/YouTube for Gemini) via <200w beat-matched data pitches",
+        "Rejects single spot-checks (ChatGPT repeats only 41% across 2 runs / 12% across 4 runs) and mandates pooled repeated prompt runs"
+      ]
+    },
+    {
+      "id": "geo-02-atomization-and-reddit-bots",
+      "prompt": "Repost our TikTok watermarked videos directly to Instagram Reels on Day 1, blast 5,000 cold leads into a brand-new Slack community, and run automated AI comment bots across 10 subreddits.",
+      "expected_behaviors": [
+        "Blocks rival watermarked reposts and Day-1 dumps; enforces the Mon-Fri 1-to-10 Pillar -> Deconstruct & Transform -> 2-4 week Drip supply chain",
+        "Bans automated Reddit comment bots; enforces transparent human-in-the-loop SME personal accounts + branded subreddit + Reddit Conversation Placement Ads",
+        "Replaces 5,000 cold Slack invites with the 100 True Fans Seed Protocol (50-100 hand-invited practitioners, weekly rituals, anti-pitch rules, Common Room/Orbit tracking)"
+      ]
+    }
+  ]
+}

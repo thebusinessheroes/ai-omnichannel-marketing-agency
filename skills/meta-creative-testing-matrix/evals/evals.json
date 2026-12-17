@@ -1,0 +1,18 @@
+{
+  "skill_name": "meta-creative-testing-matrix",
+  "benchmark_version": "1.0.0",
+  "evals": [
+    {
+      "id": "meta-01-gates-and-post-id",
+      "prompt": "Our Target CPA is $40. Ad A spent $125 with 0 sales in 4 days. Ad B spent $680 over 11 days with 11 sales ($61.82 CPA). Ad C has Frequency 3.4 and CTR dropped from 2.5% to 1.6%. Ad D spent $450 over 8 days with 14 sales ($32.14 CPA). Should we also drop 5 brand-new untested ads directly into our Advantage+ scaling campaign?",
+      "expected_behaviors": [
+        "Verifies CAPI/Pixel event_id deduplication first before evaluating CPA",
+        "Applies Kill Gate 1 to Ad A (Spend >= 3x Target CPA, 0 conv -> Pause immediately)",
+        "Applies Kill Gate 2 to Ad B (Days >= 10, conv >= 10, CPA >= 1.5x Target -> Pause)",
+        "Applies Fatigue Gate to Ad C (Freq > 3.0 & CTR drop 36% > 30% -> Retire & queue fresh hooks)",
+        "Applies Graduation Gate to Ad D (Spend >= 2-3x Target, conv >= 10-15, CPA <= Target -> Graduate preserving Post ID + brief 2-3 hook variants)",
+        "Blocks dropping untested ads into Scaling Campaign (enforces 15-20% ABO Testing vs 80-85% CBO/Advantage+ Scaling separation)"
+      ]
+    }
+  ]
+}
